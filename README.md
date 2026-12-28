@@ -32,7 +32,7 @@ Your site would be designed around your brand, content and goals.
 
 Have a project in mind? Get in touch.
 
-- **Name:** Albert
-- **Email:** [your email]
-- **Phone / WhatsApp:** [your number]
+- **Name:** Albert Amedzi
+- **Email:** `albertamedzi646@gmail.com`
+- **Phone / WhatsApp:** [`+233357616338/+233559661872]
 - **Portfolio:** [your link]
