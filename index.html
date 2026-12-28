@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#070A12" />
+    <title>Vertex — Run Your Business on One Intelligent Surface</title>
+    <meta
+      name="description"
+      content="Vertex unifies revenue, operations and forecasting into a single real-time workspace for modern operators."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ══════════════════════ NAV ══════════════════════ -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a class="brand" href="#top" aria-label="Vertex home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="#04121A"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 6l9 12 9-12" />
+            </svg>
+          </span>
+          <span class="brand__name">Vertex</span>
+        </a>
+
+        <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+          <a href="#features">Platform</a>
+          <a href="#dashboard">Analytics</a>
+          <a href="#demo">Demo</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="btn btn--primary btn--sm nav__cta"
+            >Start free</a
+          >
+        </nav>
+
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ══════════════════════ HERO ══════════════════════ -->
+      <section class="hero" id="top">
+        <canvas
+          class="hero__canvas"
+          id="heroCanvas"
+          aria-hidden="true"
+        ></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+
+        <div class="container hero__inner">
+          <span class="eyebrow">Trusted by 4,200+ operators</span>
+
+          <h1 class="hero__title">
+            Run your business on
+            <span class="grad">one intelligent surface.</span>
+          </h1>
+
+          <p class="hero__sub">
+            Vertex unifies revenue, operations and forecasting into a single
+            live workspace — so your team stops stitching spreadsheets and
+            starts making decisions.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Start free trial</a>
+            <a href="#demo" class="btn btn--ghost">
+              <svg
+                width="13"
+                height="13"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              Watch 2-min demo
+            </a>
+          </div>
+
+          <ul class="hero__stats">
+            <li>
+              <strong data-count="4200" data-suffix="+">0</strong
+              ><span>Teams</span>
+            </li>
+            <li>
+              <strong data-count="38" data-suffix="%">0</strong
+              ><span>Faster close</span>
+            </li>
+            <li>
+              <strong data-count="99.99" data-decimals="2" data-suffix="%"
+                >0</strong
+              ><span>Uptime</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">Scroll</div>
+      </section>
+
+      <!-- ══════════════════════ MARQUEE ══════════════════════ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack">
+          <span class="marquee__item">NORTHWIND</span>
+          <span class="marquee__item">Lumen Labs</span>
+          <span class="marquee__item">Arcadia</span>
+          <span class="marquee__item">HALCYON</span>
+          <span class="marquee__item">Meridian</span>
+          <span class="marquee__item">Cobalt Co.</span>
+          <span class="marquee__item">Vantage</span>
+          <span class="marquee__item">Ironclad</span>
+        </div>
+      </div>
+
+      <!-- ══════════════════════ FEATURES ══════════════════════ -->
+      <section class="features section-pad" id="features">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">The platform</span>
+            <h2 class="h-section">
+              Everything your operators <em>actually need.</em>
+            </h2>
+            <p class="lead">
+              Six modules, one data model. No integration hell, no stale
+              numbers, no waiting for the monthly report.
+            </p>
+          </div>
+
+          <div class="features__grid">
+            <article class="card tilt reveal" style="--d: 0ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 3v18h18" />
+                  <path d="M7 15l4-5 3 3 5-7" />
+                </svg>
+              </div>
+              <h3>Live revenue intelligence</h3>
+              <p>
+                Every transaction, subscription and pipeline stage streamed into
+                one authoritative number — refreshed every second, not every
+                month.
+              </p>
+              <span class="card__tag">Real-time</span>
+            </article>
+
+            <article class="card tilt reveal" style="--d: 70ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M8 2v4M16 2v4M3 10h18" />
+                </svg>
+              </div>
+              <h3>Operational planning</h3>
+              <p>
+                Headcount, capacity and budget models that recalculate
+                themselves the moment an assumption changes.
+              </p>
+              <span class="card__tag">Scenario modelling</span>
+            </article>
+
+            <article class="card tilt reveal" style="--d: 140ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6 6 1-4.5 4.3L18 20l-6-3.2L6 20l1.5-6.7L3 9l6-1z"
+                  />
+                </svg>
+              </div>
+              <h3>Predictive forecasting</h3>
+              <p>
+                Rolling 90-day forecasts with confidence bands, driven by your
+                own historical seasonality — not a generic template.
+              </p>
+              <span class="card__tag">AI-assisted</span>
+            </article>
+
+            <article class="card tilt reveal" style="--d: 0ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+                </svg>
+              </div>
+              <h3>Team workspaces</h3>
+              <p>
+                Role-based access, inline comments and audit trails. Finance
+                sees finance. Sales sees sales. Everyone sees the truth.
+              </p>
+              <span class="card__tag">Granular permissions</span>
+            </article>
+
+            <article class="card tilt reveal" style="--d: 70ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M13 2L3 14h8l-1 8 10-12h-8z" />
+                </svg>
+              </div>
+              <h3>Automated workflows</h3>
+              <p>
+                Trigger approvals, alerts and ledger entries from any metric
+                threshold. Close the loop without leaving the dashboard.
+              </p>
+              <span class="card__tag">No-code builder</span>
+            </article>
+
+            <article class="card tilt reveal" style="--d: 140ms">
+              <div class="card__icon">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Enterprise-grade security</h3>
+              <p>
+                SOC 2 Type II, encryption at rest and in transit, SSO/SAML, and
+                regional data residency on every plan.
+              </p>
+              <span class="card__tag">SOC 2 · GDPR</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ DASHBOARD ══════════════════════ -->
+      <section class="dashboard section-pad" id="dashboard">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Live analytics</span>
+            <h2 class="h-section">
+              Your numbers, <em>rendered in motion.</em>
+            </h2>
+            <p class="lead">
+              This is a real dashboard — drawn on canvas, animated in real time.
+              Hover the tiles, watch the series resolve.
+            </p>
+          </div>
+
+          <div class="dash reveal" id="dash">
+            <div class="dash__bar">
+              <span class="dash__dot"></span>
+              <span class="dash__dot"></span>
+              <span class="dash__dot"></span>
+              <span class="dash__title mono">vertex / overview</span>
+              <span class="dash__live">Live</span>
+            </div>
+
+            <div class="kpis">
+              <div class="kpi">
+                <div class="kpi__label">MRR</div>
+                <div class="kpi__value" data-count="284900" data-prefix="$">
+                  $0
+                </div>
+                <div class="kpi__delta up">▲ 12.4%</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Active accounts</div>
+                <div class="kpi__value" data-count="4200" data-suffix="">0</div>
+                <div class="kpi__delta up">▲ 6.1%</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Net churn</div>
+                <div
+                  class="kpi__value"
+                  data-count="1.8"
+                  data-decimals="1"
+                  data-suffix="%"
+                >
+                  0%
+                </div>
+                <div class="kpi__delta down">▼ 0.4%</div>
+              </div>
+              <div class="kpi">
+                <div class="kpi__label">Runway</div>
+                <div class="kpi__value" data-count="27" data-suffix=" mo">
+                  0 mo
+                </div>
+                <div class="kpi__delta up">▲ 3 mo</div>
+              </div>
+            </div>
+
+            <div class="charts">
+              <div class="panel">
+                <div class="panel__head">
+                  <span class="panel__title">Recurring revenue</span>
+                  <span class="panel__meta mono">LAST 12 MONTHS</span>
+                </div>
+                <canvas id="chartArea" aria-label="Revenue area chart"></canvas>
+                <div class="legend">
+                  <span><i style="background: #5ee7f5"></i>Actual</span>
+                  <span><i style="background: #a855f7"></i>Forecast</span>
+                </div>
+              </div>
+
+              <div class="charts__right">
+                <div class="panel">
+                  <div class="panel__head">
+                    <span class="panel__title">Revenue by segment</span>
+                  </div>
+                  <canvas id="chartBars" aria-label="Bar chart"></canvas>
+                </div>
+
+                <div class="panel">
+                  <div class="panel__head">
+                    <span class="panel__title">Plan mix</span>
+                    <span class="panel__meta mono">Q4</span>
+                  </div>
+                  <canvas id="chartDonut" aria-label="Donut chart"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ DEMO PLAYER ══════════════════════ -->
+      <section class="demo section-pad" id="demo">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Product demo</span>
+            <h2 class="h-section">See Vertex <em>in motion.</em></h2>
+            <p class="lead">
+              Two minutes. One workspace. Every number your board will ask
+              about.
+            </p>
+          </div>
+
+          <div class="player reveal" id="player">
+            <canvas id="demoCanvas" aria-label="Animated product demo"></canvas>
+
+            <div class="player__overlay">
+              <button class="player__play" id="playBtn" aria-label="Play demo">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+              </button>
+            </div>
+
+            <div class="player__caption" id="playerCaption">
+              Vertex — Operations Overview
+            </div>
+            <div class="player__progress">
+              <span id="playerProgress"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ PRICING ══════════════════════ -->
+      <section class="pricing section-pad" id="pricing">
+        <div class="container">
+          <div class="section-head reveal" style="text-align: center">
+            <span class="eyebrow">Pricing</span>
+            <h2 class="h-section">Simple plans. <em>Serious leverage.</em></h2>
+            <p class="lead" style="margin-inline: auto">
+              Start free for 14 days. No card required, no sales call, cancel in
+              one click.
+            </p>
+
+            <div
+              class="pricing__toggle"
+              role="group"
+              aria-label="Billing cycle"
+            >
+              <button class="toggle__btn is-active" data-cycle="monthly">
+                Monthly
+              </button>
+              <button class="toggle__btn" data-cycle="yearly">
+                Yearly <span>−20%</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="plans">
+            <article class="plan reveal" style="--d: 0ms">
+              <div class="plan__name">Starter</div>
+              <div class="plan__price">
+                <span class="price" data-monthly="29" data-yearly="23"
+                  >$29</span
+                >
+                <span class="per">/ seat / mo</span>
+              </div>
+              <p class="plan__desc">
+                For lean teams that want to kill the spreadsheet for good.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>Up
+                  to 5 seats
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Live revenue dashboard
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>3
+                  data sources
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Email support
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost btn--block"
+                >Start free trial</a
+              >
+            </article>
+
+            <article class="plan plan--featured reveal" style="--d: 80ms">
+              <span class="plan__badge">Most popular</span>
+              <div class="plan__name">Growth</div>
+              <div class="plan__price">
+                <span class="price" data-monthly="79" data-yearly="63"
+                  >$79</span
+                >
+                <span class="per">/ seat / mo</span>
+              </div>
+              <p class="plan__desc">
+                For scaling companies that plan in scenarios, not guesses.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Unlimited seats
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Predictive forecasting
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Unlimited data sources
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Workflow automation
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Priority support
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--primary btn--block"
+                >Start free trial</a
+              >
+            </article>
+
+            <article class="plan reveal" style="--d: 160ms">
+              <div class="plan__name">Enterprise</div>
+              <div class="plan__price">
+                <span class="price" data-monthly="199" data-yearly="159"
+                  >$199</span
+                >
+                <span class="per">/ seat / mo</span>
+              </div>
+              <p class="plan__desc">
+                For finance and ops orgs with compliance requirements.
+              </p>
+              <ul class="plan__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>SSO
+                  / SAML
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Regional data residency
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Custom models & API
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg
+                  >Dedicated success manager
+                </li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost btn--block"
+                >Talk to sales</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+      <section class="testimonials section-pad" id="testimonials">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Customer stories</span>
+            <h2 class="h-section">Operators who <em>stopped guessing.</em></h2>
+          </div>
+
+          <div class="tgrid">
+            <article class="tcard reveal" style="--d: 0ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                We cut our monthly close from nine days to four. The forecast
+                module alone paid for the contract in the first quarter.
+              </p>
+              <div class="tcard__person">
+                <div class="avatar">MR</div>
+                <div>
+                  <strong>Maya Reyes</strong
+                  ><span>CFO, Northwind Logistics</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard reveal" style="--d: 80ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                Every other tool gave us dashboards. Vertex gave us a single
+                number everyone in the room actually trusts.
+              </p>
+              <div class="tcard__person">
+                <div class="avatar">DK</div>
+                <div>
+                  <strong>Daniel Kaur</strong
+                  ><span>Head of Ops, Lumen Labs</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="tcard reveal" style="--d: 160ms">
+              <span class="tcard__quote" aria-hidden="true">"</span>
+              <div class="tcard__stars" aria-label="5 out of 5">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2l3 6.5 7 .9-5 4.9 1.2 7-6.2-3.3L5.8 21 7 14.3 2 9.4l7-.9z"
+                  />
+                </svg>
+              </div>
+              <p>
+                Onboarding took an afternoon. Our board deck now builds itself
+                from live data — I haven't pasted a chart in months.
+              </p>
+              <div class="tcard__person">
+                <div class="avatar">SL</div>
+                <div>
+                  <strong>Sofia Lindqvist</strong><span>Founder, Arcadia</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════ CTA ══════════════════════ -->
+      <section class="cta section-pad" id="contact">
+        <div class="container">
+          <div class="cta__inner reveal">
+            <span class="eyebrow">Get started</span>
+            <h2 class="h-section">Ready to see your <em>real numbers?</em></h2>
+            <p class="lead" style="margin: 16px auto 0">
+              Book a 20-minute walkthrough. We'll connect one live data source
+              and show you the difference.
+            </p>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="field">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                />
+                <div class="field__err" id="emailErr">
+                  Please enter a valid work email.
+                </div>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block">
+                Book my walkthrough
+              </button>
+              <p class="form__note">
+                No credit card. No commitment. Unsubscribe anytime.
+              </p>
+              <div class="form__success" id="formSuccess">
+                ✓ Thanks — we'll be in touch within one business day.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ══════════════════════ FOOTER ══════════════════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a class="brand" href="#top">
+              <span class="brand__mark" aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#04121A"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 6l9 12 9-12" />
+                </svg>
+              </span>
+              <span class="brand__name">Vertex</span>
+            </a>
+            <p>
+              The operating surface for modern companies. Real-time revenue,
+              planning and forecasting in one workspace.
+            </p>
+          </div>
+
+          <div>
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#features">Platform</a></li>
+              <li><a href="#dashboard">Analytics</a></li>
+              <li><a href="#demo">Demo</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#testimonials">Customers</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#top">Careers</a></li>
+              <li><a href="#top">Press</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#top">Privacy</a></li>
+              <li><a href="#top">Terms</a></li>
+              <li><a href="#top">Security</a></li>
+              <li><a href="#top">DPA</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2025 Vertex Systems Inc. All rights reserved.</span>
+          <div class="footer__social">
+            <a href="#top" aria-label="Twitter"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"
+                /></svg
+            ></a>
+            <a href="#top" aria-label="LinkedIn"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"
+                />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" /></svg
+            ></a>
+            <a href="#top" aria-label="GitHub"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
